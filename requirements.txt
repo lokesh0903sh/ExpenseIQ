@@ -1,0 +1,16 @@
+# ExpenseIQ - Production Dependencies
+# Python 3.11 recommended (PySide2 compatibility)
+
+PySide2>=5.15.2
+SQLAlchemy>=2.0.0
+alembic>=1.13.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+reportlab>=4.0.0
+openpyxl>=3.1.0
+python-dotenv>=1.0.0
+bcrypt>=4.0.0
+google-generativeai>=0.8.0
+
+# Development / testing
+pytest>=7.0.0
